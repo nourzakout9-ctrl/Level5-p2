@@ -12,8 +12,11 @@ import { red } from "@mui/material/colors";
 import FavoriteIcon from "@mui/icons-material/Favorite";
 import ShareIcon from "@mui/icons-material/Share";
 import MoreVertIcon from "@mui/icons-material/MoreVert";
-import { Box, Menu, MenuItem } from "@mui/material";
+import { Box, Checkbox, Menu, MenuItem } from "@mui/material";
 import { useRef, useState } from "react";
+import { Favorite, FavoriteBorder } from "@mui/icons-material";
+import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
+import BookmarkIcon from '@mui/icons-material/Bookmark';
 export default function Posts() {
   /*
   1- CardHeader
@@ -100,12 +103,15 @@ export default function Posts() {
               </Typography>
             </CardContent>
             <CardActions disableSpacing>
-              <IconButton aria-label="add to favorites">
-                <FavoriteIcon />
-              </IconButton>
+              <Checkbox icon={<FavoriteBorder />} checkedIcon={<Favorite sx={{color:"red"}} />} />
               <IconButton aria-label="share">
                 <ShareIcon />
               </IconButton>
+              <Box flexGrow={1}/>
+                <Checkbox
+        icon={<BookmarkBorderIcon />}
+        checkedIcon={<BookmarkIcon />}
+      />
             </CardActions>
           </Card>
         );
