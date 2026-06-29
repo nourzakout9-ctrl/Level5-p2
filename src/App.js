@@ -4,11 +4,11 @@ import {
   CssBaseline,
   Stack,
   ThemeProvider,
-  Typography,
 } from "@mui/material";
 import AppBarr from "component/AppBarr";
 import MyList from "component/MyList";
 import Posts from "component/Posts";
+import Section3 from "component/Section3";
 import React, { useState } from "react";
 import getDesignTokens from "styles/Theme";
 
@@ -28,10 +28,11 @@ function App() {
         <AppBarr />
         <Stack sx={{ flexDirection: "row" }}>
           <MyList {...{ setMyMode, theme }} />
-<Posts/>
-          <Typography sx={{ flexGrow: "2" }} variant="body1" color="initial">
+         <Posts/>
+          {/* <Typography sx={{ flexGrow: "2" }} variant="body1" color="initial">
             Section 3
-          </Typography>
+          </Typography> */}
+          <Section3 theme={theme}/>
         </Stack>
 </Box>
     </ThemeProvider>

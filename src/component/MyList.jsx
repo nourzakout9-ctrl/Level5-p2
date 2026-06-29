@@ -16,7 +16,7 @@ export default function MyList({setMyMode, theme}) {
     {title:"Setting", icon:<TuneIcon/> },
   ];
   return (
-    <Box sx={{bgcolor: theme.palette.listColor.main, flexGrow:"1.5", display:{xs:"none", md:"block"}}} >
+    <Box sx={{bgcolor: theme.palette.listColor.main, flexGrow:"3", display:{xs:"none", md:"block"}}} >
       <List sx={{position:"fixed"}}>
         {myList.map((item) => {
           return(
