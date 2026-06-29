@@ -12,7 +12,7 @@ import AccountCircle from '@mui/icons-material/AccountCircle';
 import MailIcon from '@mui/icons-material/Mail';
 import NotificationsIcon from '@mui/icons-material/Notifications';
 import MoreIcon from '@mui/icons-material/MoreVert';
-import { Menu, MenuItem } from '@mui/material';
+import { Avatar, Menu, MenuItem } from '@mui/material';
 import { useRef, useState } from 'react';
 const Search = styled('div')(({ theme }) => ({
   position: 'relative',
@@ -157,13 +157,14 @@ export default function AppBarr() {
               />
             </Search>
             <Box sx={{ flexGrow: 1 }} />
-            <Box sx={{ display: { xs: 'none', md: 'flex' } }}>
-              <IconButton size="large" aria-label="show 4 new mails" color="inherit">
+            <Box sx={{ alignItems:"center", display: { xs: 'none', md: 'flex' } }}>
+              <IconButton sx={{width:"40px", height:"40px"}}
+              size="large" aria-label="show 4 new mails" color="inherit">
                 <Badge badgeContent={4} color="error">
                   <MailIcon />
                 </Badge>
               </IconButton>
-              <IconButton
+              <IconButton sx={{width:"40px", height:"40px"}}
                 size="large"
                 aria-label="show 17 new notifications"
                 color="inherit"
@@ -184,7 +185,7 @@ export default function AppBarr() {
                 }
                 color="inherit"
               >
-                <AccountCircle />
+                <Avatar src="./images/user.png" sx={{width:"40px", height:"40px"}}/>
               </IconButton>
             </Box>
             <Box sx={{ display: { xs: 'flex', md: 'none' } }}>
