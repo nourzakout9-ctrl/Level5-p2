@@ -52,7 +52,7 @@ const StyledInputBase = styled(InputBase)(({ theme }) => ({
     },
   },
 }));
-export default function AppBarr() {
+export default function AppBarr({showList, setShowList}) {
     const inputElementmobile = useRef(null);
     const [showMobileScreen, setShowMobileScreen] = useState(false);
       const inputElementbig= useRef(null);
@@ -130,11 +130,19 @@ export default function AppBarr() {
     <AppBar position="sticky">
           <Toolbar>
             <IconButton
+            onClick={() => {
+              if(showList === "none"){
+                setShowList("block")
+              } else{
+                setShowList("none")
+              }
+            }
+            }
               size="large"
               edge="start"
               color="inherit"
               aria-label="open drawer"
-              sx={{ mr: 2 }}
+              sx={{ mr: 2, display:{xs:"block", md :"none"} }}
             >
               <MenuIcon />
             </IconButton>
