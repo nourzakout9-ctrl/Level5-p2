@@ -6,6 +6,7 @@ import {
   ThemeProvider,
   Typography,
 } from "@mui/material";
+import AddPost from "component/AddPost";
 import AppBarr from "component/AppBarr";
 import MyList from "component/MyList";
 import Posts from "component/Posts";
@@ -36,6 +37,7 @@ function App() {
           </Typography> */}
           <Section3 theme={theme}/>
         </Stack>
+        <AddPost/>
 </Box>
     </ThemeProvider>
   );
